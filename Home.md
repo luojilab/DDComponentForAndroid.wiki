@@ -8,14 +8,14 @@ demo解读请参考文章[Android彻底组件化demo发布](http://www.jianshu.c
 
 ## 单独调试和集成调试
 每个组件都支持单独调试，同时也可以集成其他组件中进行集成调试，在单独和集成调试之间不需要修改组件的属性
-### 单独调试
+#### 单独调试
 添加runalone文件夹，里面可以配置单独运行需要的Application类以及入口Activity等代码
 
 然后在AS的窗口中直接选择要调试的组件，点击run就可以运行
 
 ![随意的调试切换](http://upload-images.jianshu.io/upload_images/6650461-cabaa38ecd2e6a97.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-### 集成其他组件
+#### 集成其他组件
 如果要集成其他组件，只需要在组件的gradle.properties中添加对应组件的module名即可
 ```
 debugComponent=readercomponent,sharecomponent
