@@ -34,3 +34,5 @@ compileComponent=readercomponent,sharecomponent
 [UI跳转](https://github.com/luojilab/DDComponentForAndroid/wiki/UI%E8%B7%B3%E8%BD%AC)
 
 ## 如何兼容Arouter
+
+未完待续
