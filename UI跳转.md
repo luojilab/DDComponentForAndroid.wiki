@@ -10,25 +10,25 @@ annotationProcessor 'com.luojilab.ddcomponent:router-anno-compiler:1.0.0'
 defaultConfig {
     javaCompileOptions {
         annotationProcessorOptions {
-             arguments = [host: "reader"]
+             arguments = [host: "share"]
         }
     }
 }
 ```
-此处的"reader"是跳转URI中的host，每个组件需要设置不同的host。
+此处的"share"是跳转URI中的host，每个组件需要设置不同的host。
 
 ## 注册组件到UIRouter中
 在组件的声明周期类ApplicationLike中，添加注册和反注册代码
 ```
-public class ReaderAppLike implements IApplicationLike {
+public class ShareApplike implements IApplicationLike {
     UIRouter uiRouter = UIRouter.getInstance();
     @Override
     public void onCreate() {
-        uiRouter.registerUI("reader");
+        uiRouter.registerUI("share");
     }
     @Override
     public void onStop() {
-        uiRouter.unregisterUI("reader");
+        uiRouter.unregisterUI("share");
     }
 }
 ```
