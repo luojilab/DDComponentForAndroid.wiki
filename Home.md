@@ -4,9 +4,9 @@
 
 demo解读[Android彻底组件化demo发布](http://www.jianshu.com/p/59822a7b2fad)
 
-代码隔离[Android彻底组件化番外篇-gradle3.0.0](http://www.jianshu.com/p/c7459b59dcd5)
+代码隔离[Android彻底组件化-代码和资源隔离](http://www.jianshu.com/p/c7459b59dcd5)
 
-UI跳转 [android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/03c498e05a46)
+UI跳转 [Android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/03c498e05a46)
 
 使用ARouter [android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/aa17cf4b2dca)
 
