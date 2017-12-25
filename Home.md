@@ -4,9 +4,11 @@
 
 demo解读[Android彻底组件化demo发布](http://www.jianshu.com/p/59822a7b2fad)
 
-如何进行代码隔离和资源隔离[Android彻底组件化番外篇-gradle3.0.0](http://www.jianshu.com/p/c7459b59dcd5)
+代码隔离[Android彻底组件化番外篇-gradle3.0.0](http://www.jianshu.com/p/c7459b59dcd5)
 
-UI跳转升级改造 [android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/03c498e05a46)
+UI跳转 [android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/03c498e05a46)
+
+使用ARouter [android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/aa17cf4b2dca)
 
 ## 单独调试和集成调试
 每个组件都支持单独调试，同时也可以集成其他组件中进行集成调试，在单独和集成调试之间不需要修改组件的属性
