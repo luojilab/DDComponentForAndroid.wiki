@@ -2,11 +2,11 @@ UI跳转进过一次大的改版，目前采用中央路由+注解生成的方�
 
 ## 组件添加必要的依赖
 在组件的build.gradle中添加依赖
-```
+```gradle
 annotationProcessor 'com.luojilab.ddcomponent:router-anno-compiler:1.0.0'
 ```
 同时添加
-```
+```gradle
 defaultConfig {
     javaCompileOptions {
         annotationProcessorOptions {
@@ -19,7 +19,7 @@ defaultConfig {
 
 ## 注册组件到UIRouter中
 在组件的声明周期类ApplicationLike中，添加注册和反注册代码
-```
+```java
 public class ShareApplike implements IApplicationLike {
     UIRouter uiRouter = UIRouter.getInstance();
     @Override
@@ -35,12 +35,12 @@ public class ShareApplike implements IApplicationLike {
 
 ## 目标页面添加注解
 首先在跳转的目的Activity上添加RouteNode注解
-```
+```java
 @RouteNode(path = "/shareBook", desc = "分享书籍页面")
 public class ShareActivity extends AppCompatActivity {
 ```
 如果需要传入参数，在具体的参数定义上增加Autowired注解：
-```
+```java
 @Autowired
 String bookName;
 @Autowired
@@ -50,7 +50,7 @@ Author author;
 
 ## 自动装载
 如果想使用自动装载功能，需要在Activity的onCreate中调用方法
-```
+```java
 AutowiredService.Factory.getInstance().create().autowire(this);
 ```
 建议改方法在基类Activity中调用
@@ -76,7 +76,7 @@ bookName:String
 ## 跳转
 在发起跳转页面，有三种方式可以跳转到目的页面
 ### Bundle方式
-```
+```java
     // UI transfer with Bundle
     private void goToShareActivityWithBundle() {
         Author author = new Author();
@@ -90,7 +90,7 @@ bookName:String
     }
 ```
 ### URI方式
-```
+```java
     // UI transfer with URI
     private void goToShareActivityWithUri() {
         Author author = new Author();
@@ -104,7 +104,7 @@ bookName:String
     }
 ```
 ### startActivityForResult
-```
+```java
     //startActivityForResult
     private void goToShareActivityForResult() {
         Author author = new Author();
