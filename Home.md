@@ -35,4 +35,6 @@ compileComponent=readercomponent,sharecomponent
 
 ## 如何兼容Arouter
 
-未完待续
+demo中有分支master-arouter，具体示例了如何使用Arouter
+
+[如何使用ARouter](https://github.com/luojilab/DDComponentForAndroid/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8ARouter)
