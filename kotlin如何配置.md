@@ -51,4 +51,4 @@ class ShareMessageActivity : Activity() {
 ```
 注意此处的参数需要设置为非private，否则编译会直接报错
 
-其他配置与Java组件一致
+其他配置与Java组件一致，参见[UI跳转](https://github.com/luojilab/DDComponentForAndroid/wiki/UI%E8%B7%B3%E8%BD%AC)
