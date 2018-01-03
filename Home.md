@@ -42,3 +42,9 @@ compileComponent=readercomponent,sharecomponent
 demo中有分支master-arouter，具体示例了如何使用Arouter
 
 [如何使用ARouter](https://github.com/luojilab/DDComponentForAndroid/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8ARouter)
+
+## kotlin组件如何配置
+
+kotlin组件的配置与Java组件基本是一致的，主要区别在apt的命令上有点区别
+
+[kotlin组件配置](https://github.com/luojilab/DDComponentForAndroid/wiki/kotlin%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE)
