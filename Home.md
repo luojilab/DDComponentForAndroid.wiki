@@ -48,3 +48,9 @@ demo中有分支master-arouter，具体示例了如何使用Arouter
 kotlin组件的配置与Java组件基本是一致的，主要区别在apt的命令上有点区别
 
 [kotlin组件配置](https://github.com/luojilab/DDComponentForAndroid/wiki/kotlin%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE)
+
+
+## 官方讨论群
+DDComponent的讨论群，群号693097923，欢迎大家加入：
+
+![进群请扫码](http://upload-images.jianshu.io/upload_images/6650461-45da9dd9dc2a79b2.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
