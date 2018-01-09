@@ -10,9 +10,7 @@ UI跳转 [Android彻底组件化—UI跳转升级改造](https://www.jianshu.com
 
 使用ARouter [android彻底组件化—UI跳转升级改造](https://www.jianshu.com/p/aa17cf4b2dca)
 
-项目改造的大流程：
-![项目改造的大流程](https://github.com/luojilab/DDComponentForAndroid/blob/master/%E5%BE%97%E5%88%B0%E7%BB%84%E4%BB%B6%E5%8C%96%E6%94%B9%E9%80%A0%E5%A4%A7%E6%B5%81%E7%A8%8B%20%20%20by%20leobert.png)
-按照大流程逐步了解细节，_版本库中有原始图片_。
+
 
 ## 单独调试和集成调试
 每个组件都支持单独调试，同时也可以集成其他组件中进行集成调试，在单独和集成调试之间不需要修改组件的属性
@@ -53,6 +51,11 @@ kotlin组件的配置与Java组件基本是一致的，主要区别在apt的命�
 
 [kotlin组件配置](https://github.com/luojilab/DDComponentForAndroid/wiki/4%E3%80%81kotlin%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE)
 
+## 项目改造大致流程
+
+项目改造是个庞大的工程，开始之前可以参考一张经验图
+
+[项目改造大致流程](https://github.com/luojilab/DDComponentForAndroid/wiki/5%E3%80%81%E9%A1%B9%E7%9B%AE%E6%94%B9%E9%80%A0%E5%A4%A7%E8%87%B4%E6%B5%81%E7%A8%8B)
 
 ## 官方讨论群
 DDComponent的讨论群，群号693097923，欢迎大家加入：
